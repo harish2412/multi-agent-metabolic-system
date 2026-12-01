@@ -94,7 +94,7 @@ def interpret(analysis_result):
         sig = info.get("significance_test")
         if sig:
             line += (
-                f"; vs. cohort mean {sig.get('cohort_mean')}, "
+                f"; vs. cohort mean {sig.get('cohort_mean_excluding_subject')}, "
                 f"statistically_significant={sig.get('statistically_significant')} "
                 f"(p={sig.get('p_value')})"
             )
